@@ -34,7 +34,7 @@ EmployeeManagementSystemProject/ ├── Employee.java               # Employe
 ## ▶️ How to Run
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/EmployeeManagementSystem.git
+   git clone https://github.com/satyamsharma5/EmployeeManagementSystem.git
    cd EmployeeManagementSystemProject
 
 Compile the project:
